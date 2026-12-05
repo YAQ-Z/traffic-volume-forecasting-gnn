@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+/pems04/
+/data/
+/results/
+/reports/
+/output/
+*.npz
+*.npy
+*.pt
+*.joblib
+*.csv.gz
