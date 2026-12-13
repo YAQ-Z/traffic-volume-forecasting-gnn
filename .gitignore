@@ -14,3 +14,10 @@ __pycache__/
 *.pt
 *.joblib
 *.csv.gz
+/runs/
+/.cache/
+/metadata_snapshots/
+*.csv
+*.zip
+*.dylib
+*.lz4
