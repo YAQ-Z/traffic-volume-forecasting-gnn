@@ -10,8 +10,8 @@ DEST=ROOT/'results/s04_long_history_v1'
 NFEATURES=141
 
 
-def quarters(year,ids):
-    path=ROOT/f'pems04/pems04_{year}_flow.csv'
+def quarters(year,ids,root=ROOT):
+    path=root/f'pems04/pems04_{year}_flow.csv'
     columns=set(pd.read_csv(path,nrows=0))
     cols=[str(i) for i in ids if str(i) in columns]
     pos=np.flatnonzero(np.isin(ids.astype(str),cols))
