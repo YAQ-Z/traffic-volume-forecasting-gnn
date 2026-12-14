@@ -38,8 +38,4 @@ Three consecutive valid five-minute counts form a 15-minute target. At each fore
 
 Evaluation writes `result/all_baselines/metrics.csv` under the run directory. It includes MAE, RMSE, WAPE, mean signed error, and hotspot-onset metrics. The original test run scored 76,599,135 forecasts. MAE was 26.88 vehicles per station per 15 minutes for the GNN, 27.88 for its station-only control, and 30.42 for ridge regression.
 
-To export observed counts and all model predictions as daily CSVs in a local ZIP and verify the rows against the scores, run `sh run.sh export`. The figures in `figures/` come from the earlier sampled experiment. Its station roster and results differ from the full-period benchmark.
-
-## Code provenance
-
-OpenAI Codex generated and revised experiment code in `src/`, figure scripts in `figures/`, and tests in `tests/`. The full-period entry points (`src/full_*`) were adapted from those experiment scripts. Codex also prepared the shell runner and repository documentation. EvoXXLTraffic provides the source data.
+To export observed counts and all model predictions as daily CSVs in a local ZIP and verify the rows against the scores, run `sh run.sh export`.
